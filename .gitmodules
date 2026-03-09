@@ -15,7 +15,7 @@
 	url = https://github.com/LSPosed/LSPlt.git
 [submodule "system_properties"]
 	path = native/src/external/system_properties
-	url = https://github.com/topjohnwu/system_properties.git
+	url = git@github.com:5ec1cff/system_properties.git
 [submodule "crt0"]
 	path = native/src/external/crt0
 	url = https://github.com/topjohnwu/crt0.git
