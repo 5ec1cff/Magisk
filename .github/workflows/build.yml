@@ -15,7 +15,7 @@ on:
 jobs:
   build:
     name: Build Magisk artifacts
-    runs-on: macos-15
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
     steps:
@@ -58,7 +58,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-2025, ubuntu-24.04]
+        os: [windows-2025, macos-15]
     steps:
       - name: Check out
         uses: actions/checkout@v6
